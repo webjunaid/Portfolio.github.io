@@ -1,0 +1,45 @@
+
+
+ @media (max-width: 1000px){
+  .nav-iteam ul #bar{
+    display: block;
+  }
+  .nav-iteam{
+    display: none;
+  }
+  .nav-iteam ul li a {
+    display: none;
+  }
+  .about-container{
+    flex-direction: column-reverse;
+  }
+  .my-image img{
+    height: 200px;
+    width: 200px;
+  }
+  .my-info-text{
+    padding: 50px;
+  }
+  .about-container .about-me-text-containe{
+    text-align: center;
+    margin-right: 0;
+  }
+  .container{
+    height:250px;
+    width: 500px;
+    margin: 15px;
+  }
+  form .input{
+    width: 100%;
+  }
+  .services{
+    margin-top: -30px;
+  }
+#bar{
+  display: inline;
+}
+.my-name-text h1{
+  padding: 20px;
+}
+
+}

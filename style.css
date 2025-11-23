@@ -1,0 +1,353 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-family: "Poppins", sans-serif;
+}
+html{
+  scroll-behavior: smooth;
+}
+body {
+  background-color: rgb(24, 23, 23);
+}
+nav {
+  position: sticky;
+  top: 0;
+}
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;
+  width: 100%;
+  background: rgb(15, 15, 15);
+}
+.nav-logo {
+  width: 50%;
+  padding-left: 3%;
+}
+.nav-logo h1 {
+  color: white;
+  font-size: 30px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.nav-logo h1 span {
+  color: rgb(187, 46, 46);
+}
+.nav-iteam {
+  width: 50%;
+}
+.nav-iteam ul {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.nav-iteam ul li {
+  list-style: none;
+}
+.nav-iteam ul #bar{
+  display: none;
+    color: white;
+    font-size: 30px;
+}
+.nav-iteam ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+  padding: 10px 15px;
+}
+
+.nav-iteam ul li a:hover {
+  color: rgb(187, 46, 46);
+  border-bottom: 3px solid rgb(187, 46, 46);
+  cursor: pointer;
+  
+}
+
+.burger-nav{
+      position: absolute;
+    flex-direction: column;
+    width: 150px;
+    height: 30%;
+    top: 0%;
+   right: 0;
+  background: rgb(15, 15, 15);
+    padding: 6px 0 200px 35px;
+     display: none;
+ 
+}
+.burger-nav li{
+  list-style: none;
+  padding: 10px;
+}
+.burger-nav li a{
+  text-decoration: none;
+  color: #fff;
+  font-size: 20px;
+}
+.burger-nav li a:hover{
+  color: gray;
+}
+#bar{
+    color: #fff;
+    margin: 0 60px;
+    font-size: 30px;
+    display: none;
+
+
+}
+
+/* main section */
+main{
+  width: 100%;
+}
+.main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 5rem;
+  width: 100%;
+  
+}
+.my-image img {
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  border: none;
+  /* box-shadow: 0 0 60px 15px rgb(187, 46, 46); */
+  object-fit: cover;
+}
+.my-image img:hover {
+  box-shadow: 0 0 80px 20px rgb(187, 46, 46);
+  cursor: pointer;
+}
+
+.my-name-text {
+  text-align: center;
+  width:400px;
+  margin-top: 10px;
+  font-size: 23px;
+}
+.my-name-text h1 span {
+  color: rgb(187, 46, 46);
+}
+
+.my-info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 10px;
+  width: 100%;
+}
+.my-info-text {
+  width: 60rem;
+  color: white;
+  font-size: 18px;
+  text-align: left;
+   width: 100%;
+       padding: 50px;
+}
+.my-info-icon{
+  margin-top: 15px;
+  font-size: 40px;
+}
+.my-info-icon a {
+  margin-top: 15px;
+  font-size: 40px;
+  color: white;
+}
+.my-info-icon a i{
+      margin: 5px 15px;
+    cursor: pointer;
+    height: 50px;
+    padding: 5px;
+    width: 50px;
+    object-fit: cover;
+}
+.my-info-icon a i:hover {
+  color: rgb(187, 46, 46);
+  cursor: pointer;
+    box-shadow: 0 0 10px 2px rgb(187, 46, 46);
+    border-radius: 50%;
+}
+.btn {
+  margin-top: 20px;
+}
+.btn .hire-me {
+  color: white;
+  font-size: 20px;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 20px;
+  background: rgb(187, 46, 46);
+    box-shadow: 0 0 10px 2px rgb(187, 46, 46);
+}
+
+/* About sesction */
+.about-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 700px;
+}
+.about-container .about-me-text-containe {
+  width: 64%;
+  margin-right: 50px;
+}
+.about-me-text-containe h1 {
+  color: #fff;
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+.my-name-text h1{
+  color: #fff;
+}
+.about-me-text-containe h1 span {
+  color: rgb(187, 46, 46);
+}
+.about-me-text-containe #web-dev {
+  color: rgb(187, 46, 46);
+  font-size: 25px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+.about-me-text-containe p {
+  color: #fff;
+  font-size: 17px;
+}
+#btn {
+  color: white;
+  font-size: 18px;
+  border: none;
+  margin-top: 25px;
+  border-radius: 20px;
+  padding: 8px 20px;
+  background: rgb(187, 46, 46);
+    box-shadow: 0 0 10px 2px rgb(187, 46, 46);
+}
+
+
+.service-text-container{
+  text-align: center;
+  color: white;
+  margin-bottom: 20px;
+  font-size: 30px;
+}
+.services {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 50px;
+  flex-wrap: wrap;
+  color: white;
+}
+.container {
+  height: 186px;
+  width: 400px;
+  margin: 30px;
+  background-color: rgb(187, 46, 46);
+  padding: 20px;
+  border: none;
+  border-radius: 20px;
+}
+.container:hover {
+  box-shadow: 0 0 10px 2px rgb(187, 46, 46);
+  cursor: pointer;
+}
+.service-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+.container h2{
+  margin-bottom: 15px;
+  color : #000;  
+  font-size: 30px;
+
+}
+
+
+/* Contact form */
+
+.contect-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+.contect-me{
+  color: white;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 70%;
+}
+.contect-me h1{
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+.contect-me h1 span{
+ color: rgb(187, 46, 46);
+}
+form{
+      display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 50px;
+    width: 100%;
+}
+form .input{
+ margin: 20px;
+    padding: 10px;
+    width: 65%;
+    font-size: 18px;
+border-radius: 8px;
+    border: 3px solid rgb(187, 46, 46);
+    outline: none;
+}
+
+
+.footer-container{
+  background-color: rgb(15, 15, 15);
+  text-align: center;
+  padding: 2px 0;
+  margin-top: 50px;
+}
+.footer-container p{
+  color: white;
+  font-size: 17px;
+  padding: 20px 0;
+}
+
+#footer-icon a {
+  font-size: 30px;
+  color: white;
+
+}
+#footer-icon a i{
+      margin: 5px 15px;
+    cursor: pointer;
+    height: 40px;
+    padding: 5px;
+    width: 40px;
+    object-fit: cover;  
+  font-size: 30px;
+
+}
+
+
